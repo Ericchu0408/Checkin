@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36705.20 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "康田簽到系統", "康田簽到系統\康田簽到系統.csproj", "{DAE247CD-64C1-4AD5-A307-56AEFD45960A}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{DAE247CD-64C1-4AD5-A307-56AEFD45960A}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{DAE247CD-64C1-4AD5-A307-56AEFD45960A}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{DAE247CD-64C1-4AD5-A307-56AEFD45960A}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{DAE247CD-64C1-4AD5-A307-56AEFD45960A}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {691C8028-A828-432C-B1BC-5E43AF18D920}
+	EndGlobalSection
+EndGlobal

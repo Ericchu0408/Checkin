@@ -1,0 +1,25 @@
+@model 康田簽到系統.Models.Student
+
+@{
+    ViewData["Title"] = "新增學生";
+}
+
+<h2>新增學生</h2>
+
+<form asp-action="Create" method="post">
+    <div class="mb-3">
+        <label class="form-label">姓名</label>
+        <input class="form-control" asp-for="Name" />
+    </div>
+    <div class="mb-3">
+        <label class="form-label">卡號</label>
+        <input class="form-control" asp-for="CardId" />
+    </div>
+    <div class="mb-3">
+        <label class="form-label">家長 LINE User ID</label>
+        <input class="form-control" asp-for="ParentLineUserId" placeholder="例如：U1a2b3c4d5e6f7890..." />
+        <div class="form-text">家長加入 LINE Bot 好友後傳訊息，機器人會自動回覆其 User ID。</div>
+    </div>
+    <button class="btn btn-primary">儲存</button>
+    <a class="btn btn-secondary" asp-action="Index">返回</a>
+</form>

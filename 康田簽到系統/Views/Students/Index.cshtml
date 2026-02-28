@@ -1,0 +1,37 @@
+@model IEnumerable<康田簽到系統.Models.Student>
+
+@{
+    ViewData["Title"] = "學生名單";
+}
+
+<h2>學生名單</h2>
+<p>
+    <a class="btn btn-primary" asp-action="Create">新增學生</a>
+</p>
+<table class="table table-striped">
+    <thead>
+        <tr>
+            <th>ID</th>
+            <th>姓名</th>
+            <th>卡號</th>
+            <th>家長 LINE User ID</th>
+            <th></th>
+        </tr>
+    </thead>
+    <tbody>
+@foreach(var s in Model)
+{
+    <tr>
+        <td>@s.Id</td>
+        <td>@s.Name</td>
+        <td>@s.CardId</td>
+        <td>@s.ParentLineUserId</td>
+        <td>
+            <a class="btn btn-sm btn-secondary" asp-action="Edit" asp-route-id="@s.Id">編輯</a>
+            <a class="btn btn-sm btn-info" asp-action="Details" asp-route-id="@s.Id">查看</a>
+            <a class="btn btn-sm btn-danger" asp-action="Delete" asp-route-id="@s.Id">刪除</a>
+        </td>
+    </tr>
+}
+    </tbody>
+</table>
